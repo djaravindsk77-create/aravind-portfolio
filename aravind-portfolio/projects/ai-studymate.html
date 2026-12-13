@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI StudyMate | Aravind S Kumar</title>
+    <link rel="icon" href="../profile.jpeg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+    <div class="container">
+        <a class="navbar-brand" href="../index.html">Aravind S Kumar<span>.</span></a>
+        <div class="ms-auto d-flex gap-2">
+            <a href="../index.html#projects" class="btn-outline-editorial py-2 px-3">← All Projects</a>
+        </div>
+    </div>
+</nav>
+
+<header class="project-hero">
+    <div class="container">
+        <a href="../index.html#projects" class="back-link">← Back to Portfolio</a>
+        <div class="project-category">Generative AI • Local LLM Tutoring Platform</div>
+        <h1 class="display-5 fw-bold mb-3" style="color: var(--accent);">AI StudyMate</h1>
+        <p class="lead text-muted mb-4" style="max-width: 760px;">
+            An end-to-end AI exam preparation and personalized tutoring platform developed during my SmartED Innovations AI Internship—combining FastAPI backends, PDF document Q&amp;A, and local LLM inference via Ollama.
+        </p>
+
+        <div class="tech-tags mb-4">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">Ollama (Local LLMs)</span>
+            <span class="tech-tag">Generative AI</span>
+            <span class="tech-tag">Prompt Engineering</span>
+            <span class="tech-tag">PDF Processing</span>
+        </div>
+
+        <div class="d-flex flex-wrap gap-3">
+            <span class="btn-disabled-muted">GitHub Repository — Coming Soon</span>
+        </div>
+    </div>
+</header>
+
+<section class="section">
+    <div class="container">
+        <div class="editorial-card">
+            <div>
+                <div class="project-category">Overview &amp; Key Capabilities</div>
+                <h4>Adaptive Exam Preparation Powered by Local LLMs</h4>
+                <p>
+                    AI StudyMate transforms static study materials into interactive, personalized tutoring sessions without relying on costly cloud inference APIs. Built with Python and FastAPI, it orchestrates local models through Ollama to evaluate student comprehension dynamically.
+                </p>
+                <ul class="feature-list mt-4">
+                    <li><strong>AI-Powered Topic Explanations &amp; Summaries:</strong> Breaks down complex syllabus concepts into structured, easy-to-revise explanations.</li>
+                    <li><strong>PDF-Based Learning &amp; Q&amp;A:</strong> Extracts text from uploaded lecture notes and textbooks to answer contextual student questions.</li>
+                    <li><strong>Practice MCQs, Mock Tests &amp; Answer Evaluation:</strong> Generates topic-specific quizzes and evaluates written responses with constructive feedback.</li>
+                    <li><strong>AI-Generated Flashcards &amp; Adaptive Learning:</strong> Dynamically adjusts study recommendations based on quiz accuracy and weak areas.</li>
+                    <li><strong>Personalized Study Planner &amp; Pomodoro Timer:</strong> Integrates time-boxed focus sessions with progress analytics.</li>
+                    <li><strong>Local AI Processing with Ollama:</strong> Ensures low-latency, offline-capable LLM execution on local hardware.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 8-Screenshot Gallery -->
+        <div class="mt-5 pt-4">
+            <div class="section-header text-start mb-4">
+                <span class="section-eyebrow">Interface &amp; Walkthrough</span>
+                <h3 class="section-title">Platform Screenshots</h3>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox('../assets/ai-studymate/screen-1.jpg')">
+                    <img src="../assets/ai-studymate/screen-1.jpg" alt="AI StudyMate Screen 1" onerror="this.parentElement.style.display='none'">
+                    <div class="gallery-caption">Screen 01 — Student Learning Dashboard</div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('../assets/ai-studymate/screen-2.jpg')">
+                    <img src="../assets/ai-studymate/screen-2.jpg" alt="AI StudyMate Screen 2" onerror="this.parentElement.style.display='none'">
+                    <div class="gallery-caption">Screen 02 — AI Topic Explainer &amp; Summaries</div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('../assets/ai-studymate/screen-3.jpg')">
+                    <img src="../assets/ai-studymate/screen-3.jpg" alt="AI StudyMate Screen 3" onerror="this.parentElement.style.display='none'">
+                    <div class="gallery-caption">Screen 03 — PDF Document Q&amp;A</div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('../assets/ai-studymate/screen-4.jpg')">
+                    <img src="../assets/ai-studymate/screen-4.jpg" alt="AI StudyMate Screen 4" onerror="this.parentElement.style.display='none'">
+                    <div class="gallery-caption">Screen 04 — Adaptive Mock Tests &amp; MCQs</div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('../assets/ai-studymate/screen-5.jpg')">
+                    <img src="../assets/ai-studymate/screen-5.jpg" alt="AI StudyMate Screen 5" onerror="this.parentElement.style.display='none'">
+                    <div class="gallery-caption">Screen 05 — AI Answer Evaluation</div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('../assets/ai-studymate/screen-6.jpg')">
+                    <img src="../assets/ai-studymate/screen-6.jpg" alt="AI StudyMate Screen 6" onerror="this.parentElement.style.display='none'">
+                    <div class="gallery-caption">Screen 06 — AI-Generated Flashcards</div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('../assets/ai-studymate/screen-7.jpg')">
+                    <img src="../assets/ai-studymate/screen-7.jpg" alt="AI StudyMate Screen 7" onerror="this.parentElement.style.display='none'">
+                    <div class="gallery-caption">Screen 07 — Study Planner &amp; Pomodoro Timer</div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('../assets/ai-studymate/screen-8.jpg')">
+                    <img src="../assets/ai-studymate/screen-8.jpg" alt="AI StudyMate Screen 8" onerror="this.parentElement.style.display='none'">
+                    <div class="gallery-caption">Screen 08 — Performance Analytics</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center mt-5 pt-4 border-top" style="border-color: var(--border-subtle) !important;">
+            <a href="lumora.html" class="btn-outline-editorial">← Previous: Lumora</a>
+            <a href="smart-gas-system.html" class="btn-alabaster">Next Project: Smart Gas System →</a>
+        </div>
+    </div>
+</section>
+
+<div class="lightbox-modal" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">×</button>
+    <img id="lightbox-img" src="" alt="Expanded Screenshot">
+</div>
+
+<footer>
+    <p>© 2026 Aravind S Kumar • AI StudyMate Project Showcase</p>
+</footer>
+
+<script>
+    function openLightbox(src) {
+        document.getElementById('lightbox-img').src = src;
+        document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox() {
+        document.getElementById('lightbox').classList.remove('open');
+    }
+</script>
+</body>
+</html>
